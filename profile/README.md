@@ -15,11 +15,15 @@
 - 默认不依赖 `/data`；大体积数据可通过配置或软链接显式迁移。
 - 仓库不提交密码、令牌、私钥、会话数据和未授权的第三方文件。
 - 安装、配置和真正生效应明确分离；有副作用的操作必须显式执行。
-- 项目应包含简明 README、自动测试，并尽量提供便于 AI 安全操作的 `SKILL.md`。
+- 每个仓库必须保留一份仓库级 AI Skill，默认位于 `skills/<repo-name>/SKILL.md`。
+- Skill 必须说明只读检查、配置变更和有副作用操作的边界，不得引导 AI 输出或提交凭据。
+- 项目还应包含简明 README 和可重复执行的自动测试。
 
 ## 项目
 
 - [`pto-path`](https://github.com/pypto-tools/pto-path)：按目标管理 direct、UniVPN、网关和 SSH 跳板访问路径。
+- [`pto-simpler-perf-tracker`](https://github.com/pypto-tools/pto-simpler-perf-tracker)：追踪 Simpler PR 级 Ascend NPU 性能变化。
+- [`pto-system-doctor`](https://github.com/pypto-tools/pto-system-doctor)：诊断共享 Linux 服务器的网络和磁盘健康状态。
 - [`npu-taskqueue`](https://github.com/pypto-tools/npu-taskqueue)：面向共享 Ascend NPU 服务器的轻量任务队列。
 - [`ci-panel`](https://github.com/pypto-tools/ci-panel)：管理 GitHub Actions self-hosted runner 的 Web 面板。
 
