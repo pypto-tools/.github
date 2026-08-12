@@ -26,5 +26,6 @@
 - [`pto-system-doctor`](https://github.com/pypto-tools/pto-system-doctor)：诊断共享 Linux 服务器的网络和磁盘健康状态。
 - [`npu-taskqueue`](https://github.com/pypto-tools/npu-taskqueue)：面向共享 Ascend NPU 服务器的轻量任务队列。
 - [`ci-panel`](https://github.com/pypto-tools/ci-panel)：管理 GitHub Actions self-hosted runner 的 Web 面板。
+- [`pto-toolbox`](https://github.com/pypto-tools/pto-toolbox)：自包含单文件 shell 小工具集合，收纳小到不值得单独开仓的工具。
 
 每个项目的具体安装、权限和安全边界，以各仓库 README 为准。
